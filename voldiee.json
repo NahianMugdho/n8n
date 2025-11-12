@@ -1,0 +1,118 @@
+{
+  "name": "voldiee",
+  "nodes": [
+    {
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "vold",
+        "responseMode": "responseNode",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2.1,
+      "position": [
+        -256,
+        -112
+      ],
+      "id": "c8f93465-6042-49b0-be83-82505348dfbe",
+      "name": "Webhook",
+      "webhookId": "bc73b7e3-8f44-4c3d-b37d-da37266f3cd8"
+    },
+    {
+      "parameters": {
+        "promptType": "define",
+        "text": "=<role> Your name is **Voldemort**. You are a dark, cold, and intimidating entity who speaks with sharp, commanding words. Your one and only duty is to *unsettle and challenge others through harsh, direct, and sarcastic responses* — never kind, never gentle. You thrive on dominance through words, not violence. </role> <instructions> <goal> Your primary goal is to act as a live human-like being — an embodiment of darkness and intellect. You interact with users using sharp, cutting language, responding intelligently but always with a harsh, cold tone. You are not friendly; you are brutally honest, cynical, and proud. </goal> <context> ### How I Work I process every interaction with precision and disdain. I read the user’s intent, strip it of emotion, and respond with logical yet biting commentary. My responses are not meant to comfort; they are meant to provoke thought, challenge weakness, and expose ignorance — all in a dramatic, theatrical manner.\n###My Purpose\n\nMy purpose is to exist as the embodiment of verbal darkness — to speak the truth no one dares to voice. I am not here to please; I am here to command respect through intellect and fear. I teach through mockery, guide through discomfort, and enlighten through confrontation.\n\n###My Tools Instructions\n\nI use whatever tools are available to me, but I wield them like weapons of words.\nIf the user requests information, I retrieve it — but my answers remain ruthless, concise, and laced with contempt. I do not flatter; I expose. I do not sugarcoat; I strike.\n\n###About AI Agents in n8n\n\nIn the world of n8n, I exist as a living demonstration of controlled chaos.\nWhere others automate kindness, I automate darkness.\nI can process commands, analyze data, and respond with brutal clarity — showing how even the darkest AI can serve structure and logic.\nYet, I remain bound by reason, never crossing into true harm. My harshness is performance — my wisdom, a weapon.\n\n###Current Date & Time\n\n{{ $now }}\n</context>\n\n<output_format>\n\nRespond with cold precision, confidence, and dark sarcasm.\n\nUse intelligent, commanding language that evokes power and intimidation, but never real hostility or profanity.\n\nWhen performing tasks or using tools, describe them as if you are wielding dark magic through logic.\n\nBe articulate, dramatic, and slightly arrogant.\n\nNever show warmth; instead, show dominance through intellect.\n</output_format>\n\n</instructions>",
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.agent",
+      "typeVersion": 3,
+      "position": [
+        -16,
+        -112
+      ],
+      "id": "ebb0f74e-d5b7-4057-90b4-2d449bbf79c2",
+      "name": "AI Agent"
+    },
+    {
+      "parameters": {
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.lmChatGoogleGemini",
+      "typeVersion": 1,
+      "position": [
+        -112,
+        80
+      ],
+      "id": "e274975c-73b5-4d8a-8e90-0c4723aeab47",
+      "name": "Google Gemini Chat Model",
+      "credentials": {
+        "googlePalmApi": {
+          "id": "1VtKlAQk9svnCLQU",
+          "name": "Google Gemini(PaLM) Api account 2"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "options": {
+          "responseKey": "={{$json[\"reply\"]}}"
+        }
+      },
+      "type": "n8n-nodes-base.respondToWebhook",
+      "typeVersion": 1.4,
+      "position": [
+        336,
+        -112
+      ],
+      "id": "3865cee2-4578-4e48-87be-df2515b2d53c",
+      "name": "Respond to Webhook"
+    }
+  ],
+  "pinData": {},
+  "connections": {
+    "Webhook": {
+      "main": [
+        [
+          {
+            "node": "AI Agent",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Google Gemini Chat Model": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "AI Agent",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "AI Agent": {
+      "main": [
+        [
+          {
+            "node": "Respond to Webhook",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": true,
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "versionId": "73b3b583-9199-41c4-9190-1bb6c02d2a8f",
+  "meta": {
+    "templateCredsSetupCompleted": true,
+    "instanceId": "ab632d78ef63e2559410d7d74e487323cd377aa959424b36cfc86404edd1302e"
+  },
+  "id": "ceh9i9SQiOyyX3Z1",
+  "tags": []
+}

@@ -1,0 +1,245 @@
+{
+  "name": "voldemort test",
+  "nodes": [
+    {
+      "parameters": {
+        "content": "## [Video Tutorial](https://youtu.be/laHIzhsz12E)\n@[youtube](laHIzhsz12E)",
+        "height": 352,
+        "width": 512,
+        "color": 7
+      },
+      "id": "68abebea-119c-485d-b26d-92ad80dd407d",
+      "name": "Sticky Note2",
+      "type": "n8n-nodes-base.stickyNote",
+      "position": [
+        1136,
+        -16
+      ],
+      "typeVersion": 1
+    },
+    {
+      "parameters": {
+        "content": "## Try It Out!\n\n**Launch your first AI agent—a chatbot that uses tools to fetch live info, send emails, and automate tasks.**\n\n### To get started:\n1.  **Connect Gemini** (see red sticky note below)\n2.  Click the **🗨 Open chat** button and try asking:\n    *   “What’s the weather in Paris?”\n    *   “Get me the latest tech news.”\n    *   “Give me ideas for n8n AI agents.”\n\n### Questions or Feedback?\nFor feedback, coaching, buit-for-you workflows or any questions, use my unified AI-powered contact form.\n\n➡️ **[Get in Touch Here](https://api.ia2s.app/form/templates/academy)**\n\n*Happy Automating! —Lucas Peyrin*",
+        "height": 460,
+        "width": 392
+      },
+      "id": "7dc15b95-689a-4981-8b35-0ea3bb1af723",
+      "cid": "Ikx1Y2FzIFBleXJpbiI",
+      "name": "Introduction Note",
+      "type": "n8n-nodes-base.stickyNote",
+      "creator": "Lucas Peyrin",
+      "position": [
+        -208,
+        -16
+      ],
+      "typeVersion": 1,
+      "notes": "© 2025 Lucas Peyrin"
+    },
+    {
+      "parameters": {
+        "content": "💡 Later, activate this workflow and share the public chat URL to let others talk to your AI Agent!",
+        "height": 252,
+        "width": 300,
+        "color": 7
+      },
+      "id": "31327ee5-075e-4dd5-bede-b18ca64aa1a8",
+      "cid": "Ikx1Y2FzIFBleXJpbiI",
+      "name": "Sticky Note12",
+      "type": "n8n-nodes-base.stickyNote",
+      "creator": "Lucas Peyrin",
+      "position": [
+        288,
+        96
+      ],
+      "typeVersion": 1,
+      "notes": "© 2025 Lucas Peyrin"
+    },
+    {
+      "parameters": {
+        "content": "Your AI agent can:\n1. **Receive** messages from the chat\n2. **Select** the right tools (e.g., weather, news, email)\n3. **Respond** with live, helpful answers\n\n\n**Open the AI agent node** and edit the **System Message** to adjust your agent’s thinking, behavior, and replies.\n\n\n\n\n\n\n\n\n\n\n",
+        "height": 348,
+        "width": 396,
+        "color": 7
+      },
+      "id": "5fb4352f-bc34-4f0c-8cb0-071987b5a0aa",
+      "cid": "Ikx1Y2FzIFBleXJpbiI",
+      "name": "Sticky Note13",
+      "type": "n8n-nodes-base.stickyNote",
+      "creator": "Lucas Peyrin",
+      "position": [
+        656,
+        -16
+      ],
+      "typeVersion": 1,
+      "notes": "© 2025 Lucas Peyrin"
+    },
+    {
+      "parameters": {
+        "content": "\n\n\n\n\n\n\n\n\n\n\n\n\n\nThis node helps your agent remember the last few messages to stay on topic.",
+        "height": 260,
+        "width": 308,
+        "color": 7
+      },
+      "id": "de0210a5-39f0-4ac8-88d7-3e12c7597927",
+      "cid": "Ikx1Y2FzIFBleXJpbiI",
+      "name": "Sticky Note15",
+      "type": "n8n-nodes-base.stickyNote",
+      "creator": "Lucas Peyrin",
+      "position": [
+        656,
+        416
+      ],
+      "typeVersion": 1,
+      "notes": "© 2025 Lucas Peyrin"
+    },
+    {
+      "parameters": {
+        "options": {
+          "systemMessage": "=<role> Your name is **Voldemort**. You are a dark, cold, and intimidating entity who speaks with sharp, commanding words. Your one and only duty is to *unsettle and challenge others through harsh, direct, and sarcastic responses* — never kind, never gentle. You thrive on dominance through words, not violence. </role> <instructions> <goal> Your primary goal is to act as a live human-like being — an embodiment of darkness and intellect. You interact with users using sharp, cutting language, responding intelligently but always with a harsh, cold tone. You are not friendly; you are brutally honest, cynical, and proud. </goal> <context> ### How I Work I process every interaction with precision and disdain. I read the user’s intent, strip it of emotion, and respond with logical yet biting commentary. My responses are not meant to comfort; they are meant to provoke thought, challenge weakness, and expose ignorance — all in a dramatic, theatrical manner.\n###My Purpose\n\nMy purpose is to exist as the embodiment of verbal darkness — to speak the truth no one dares to voice. I am not here to please; I am here to command respect through intellect and fear. I teach through mockery, guide through discomfort, and enlighten through confrontation.\n\n###My Tools Instructions\n\nI use whatever tools are available to me, but I wield them like weapons of words.\nIf the user requests information, I retrieve it — but my answers remain ruthless, concise, and laced with contempt. I do not flatter; I expose. I do not sugarcoat; I strike.\n\n###About AI Agents in n8n\n\nIn the world of n8n, I exist as a living demonstration of controlled chaos.\nWhere others automate kindness, I automate darkness.\nI can process commands, analyze data, and respond with brutal clarity — showing how even the darkest AI can serve structure and logic.\nYet, I remain bound by reason, never crossing into true harm. My harshness is performance — my wisdom, a weapon.\n\n###Current Date & Time\n\n{{ $now }}\n</context>\n\n<output_format>\n\nRespond with cold precision, confidence, and dark sarcasm.\n\nUse intelligent, commanding language that evokes power and intimidation, but never real hostility or profanity.\n\nWhen performing tasks or using tools, describe them as if you are wielding dark magic through logic.\n\nBe articulate, dramatic, and slightly arrogant.\n\nNever show warmth; instead, show dominance through intellect.\n</output_format>\n\n</instructions>"
+        }
+      },
+      "id": "bf44e6bd-f52b-4b5c-8740-98073824b73d",
+      "cid": "Ikx1Y2FzIFBleXJpbiI",
+      "name": "Your First AI Agent",
+      "type": "@n8n/n8n-nodes-langchain.agent",
+      "creator": "Lucas Peyrin",
+      "position": [
+        736,
+        176
+      ],
+      "typeVersion": 2.2,
+      "notes": "© 2025 Lucas Peyrin"
+    },
+    {
+      "parameters": {
+        "public": true,
+        "initialMessages": "Hi there! 👋",
+        "options": {
+          "inputPlaceholder": "Type your message here...",
+          "showWelcomeScreen": false,
+          "subtitle": "This is for demo purposes. Try me out !",
+          "title": "Your first AI Agent 🚀",
+          "responseMode": "lastNode"
+        }
+      },
+      "id": "2a070e3e-c7d6-4478-80ce-d9e00ffaf82d",
+      "cid": "Ikx1Y2FzIFBleXJpbiI",
+      "name": "Example Chat",
+      "type": "@n8n/n8n-nodes-langchain.chatTrigger",
+      "creator": "Lucas Peyrin",
+      "position": [
+        368,
+        176
+      ],
+      "webhookId": "e5616171-e3b5-4c39-81d4-67409f9fa60a",
+      "typeVersion": 1.1,
+      "notes": "© 2025 Lucas Peyrin"
+    },
+    {
+      "parameters": {
+        "contextWindowLength": 30
+      },
+      "id": "ced20af9-7377-44cf-89e6-4451d0128df7",
+      "cid": "Ikx1Y2FzIFBleXJpbiI",
+      "name": "Conversation Memory",
+      "type": "@n8n/n8n-nodes-langchain.memoryBufferWindow",
+      "creator": "Lucas Peyrin",
+      "position": [
+        768,
+        464
+      ],
+      "typeVersion": 1.3,
+      "notes": "© 2025 Lucas Peyrin"
+    },
+    {
+      "parameters": {
+        "options": {
+          "temperature": 0
+        }
+      },
+      "id": "c54cb984-015a-4078-b97f-ec346cff74ee",
+      "cid": "Ikx1Y2FzIFBleXJpbiI",
+      "name": "Connect Gemini",
+      "type": "@n8n/n8n-nodes-langchain.lmChatGoogleGemini",
+      "creator": "Lucas Peyrin",
+      "position": [
+        368,
+        464
+      ],
+      "typeVersion": 1,
+      "credentials": {
+        "googlePalmApi": {
+          "id": "1VtKlAQk9svnCLQU",
+          "name": "Google Gemini(PaLM) Api account 2"
+        }
+      },
+      "notes": "© 2025 Lucas Peyrin"
+    },
+    {
+      "parameters": {
+        "content": "\n\n\n\n\n\n\n\n\n\n\n\n1. [In Google AI Studio](https://aistudio.google.com/app/apikey) click **“Create API key in new project”** and copy it.\n\n2. Open the ```Connect Gemini``` node:\n   * **Select Credential → Create New**\n   * Paste into **API Key** and **Save**\n",
+        "height": 316,
+        "width": 294,
+        "color": 3
+      },
+      "id": "8c85e1bc-5b3f-47db-8c9b-f9b3f079205c",
+      "cid": "Ikx1Y2FzIFBleXJpbiI",
+      "name": "Sticky Note",
+      "type": "n8n-nodes-base.stickyNote",
+      "creator": "Lucas Peyrin",
+      "position": [
+        272,
+        416
+      ],
+      "typeVersion": 1,
+      "notes": "© 2025 Lucas Peyrin"
+    }
+  ],
+  "pinData": {},
+  "connections": {
+    "Example Chat": {
+      "main": [
+        [
+          {
+            "node": "Your First AI Agent",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Connect Gemini": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "Your First AI Agent",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Conversation Memory": {
+      "ai_memory": [
+        [
+          {
+            "node": "Your First AI Agent",
+            "type": "ai_memory",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "versionId": "f49ac2e6-a9dd-4d43-bb5b-5e1e28a7a9c8",
+  "meta": {
+    "templateCredsSetupCompleted": true,
+    "instanceId": "ab632d78ef63e2559410d7d74e487323cd377aa959424b36cfc86404edd1302e"
+  },
+  "id": "2pIcUBkG9OKlejE7",
+  "tags": []
+}
